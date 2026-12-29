@@ -126,7 +126,7 @@
       "items": [
         { "name": "Paneer Butter masala", "price": 250 },
         { "name": "Kadhai paneer", "price": 300 },
-        { "name": "Shaahi paneer", "price": 260 },
+        { "name": "Shahi paneer", "price": 260 },
         { "name": "Matar paneer", "price": 250 },
         { "name": "Palak paneer", "price": 250 },
         { "name": "Mushroom masala", "price": 200 },
@@ -154,7 +154,7 @@
       "columns": 1,
       "items": [
         { "name": "Aloo Ke Gutke", "price": 120 },
-        { "name": "Bhatt Ki Churdkhani", "price": 160 },
+        { "name": "Bhatt ki Churkani", "price": 160 },
         { "name": "Kumaoni Raita", "price": 100 }
       ]
     },
@@ -188,9 +188,9 @@
       "icon": "UtensilsCrossed",
       "columns": 1,
       "items": [
-        { "name": "Veg thali", "price": 180, "subtitle": "4 roti, quater rice, 1 seasonal sabzi, 1 dal, pickle, onion salad" },
-        { "name": "Special thali", "price": 350, "subtitle": "4 butter roti, quatar rice, 1 paneer sabzi, 1 dal makhni, pickle, veg salad" },
-        { "name": "Kumaoni thali", "price": 350, "subtitle": "2 madue ki roti, quarter rice, aloo ke gutke, Bhatt ki chudkani, pahadi rayta" }
+        { "name": "Veg thali", "price": 180, "subtitle": "4 roti, quarter rice, 1 seasonal sabzi, 1 dal, pickle, onion salad" },
+        { "name": "Special thali", "price": 350, "subtitle": "4 butter roti, quarter rice, 1 paneer sabzi, 1 dal makhni, pickle, veg salad" },
+        { "name": "Kumaoni thali", "price": 350, "subtitle": "2 madue ki roti, quarter rice, aloo ke gutke, bhatt ki churkani, pahadi rayta" }
       ]
     },
     {
@@ -217,8 +217,8 @@
         { "name": "Vanilla Ice cream", "price": 100, "subtitle": "double scoop" },
         { "name": "Chocolate Ice cream", "price": 70, "subtitle": "single scoop" },
         { "name": "Chocolate Ice cream", "price": 120, "subtitle": "double scoop" },
-        { "name": "Butter scotch Ice cream", "price": 70, "subtitle": "single scoop" },
-        { "name": "Butter scotch Ice cream", "price": 120, "subtitle": "double scoop" }
+        { "name": "Butterscotch Ice cream", "price": 70, "subtitle": "single scoop" },
+        { "name": "Butterscotch Ice cream", "price": 120, "subtitle": "double scoop" }
       ]
     }
   ]
